@@ -1,0 +1,8 @@
+{
+  "testEnvironment": "jsdom",
+  "testMatch": ["**/tests/**/*.test.js"],
+  "transform": {
+    "^.+\\.[jt]sx?$": "babel-jest"
+  },
+  "setupFilesAfterFramework": []
+}
